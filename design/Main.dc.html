@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>NextKorDoc 사업 진행 대시보드</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F6FA}
+a{color:#1A56A4}a:hover{color:#1E3A5F}
+.nav{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:8px;color:#CBD5E1;text-decoration:none;font-size:14px;min-height:24px}
+.nav:hover{background:#27496F;color:#FFFFFF}
+.card{background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:20px;box-sizing:border-box}
+.th{font-size:12px;color:#475569;font-weight:500;text-align:left;padding:10px 12px;border-bottom:1px solid #E2E8F0;white-space:nowrap}
+.td{font-size:13px;color:#0F172A;padding:10px 12px;border-bottom:1px solid #F1F5F9;vertical-align:middle}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:0 14px;border-radius:8px;font:500 13px 'Noto Sans KR',sans-serif;cursor:pointer;border:1px solid #CBD5E1;background:#FFFFFF;color:#1E3A5F}
+.btn-p{background:#1A56A4;border-color:#1A56A4;color:#FFFFFF}
+</style>
+</helmet>
+<div style="font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif; color: #0F172A; display: flex; flex-wrap: wrap; min-height: 100vh; background: #F4F6FA">
+
+<nav aria-label="주 메뉴" style="flex: 1 1 232px; max-width: 260px; background: #1E3A5F; padding: 20px 14px; box-sizing: border-box; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 4px 8px 20px">
+<div style="width: 32px; height: 32px; border-radius: 8px; background: #0EA5E9; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">N</div>
+<div><div style="color: #FFFFFF; font-weight: 700; font-size: 16px">NextKorDoc</div><div style="color: #94A3B8; font-size: 11px">문서 기준 검토 · v1.0</div></div>
+</div>
+<a class="nav" href="#" style="background: #27496F; color: #FFFFFF">S1 사업 진행 현황</a>
+<a class="nav" href="#">S2 기준 문서 · 규칙표</a>
+<a class="nav" href="#">S3 문서 연결</a>
+<a class="nav" href="#">S4 점검 계획 승인</a>
+<a class="nav" href="Review.dc.html">S5 평가 결과</a>
+<a class="nav" href="Review.dc.html">S6 보완 처리</a>
+<a class="nav" href="#">S7 통합본</a>
+<a class="nav" href="#">S8 한글 변환</a>
+<a class="nav" href="#">S9 최종 검수</a>
+<a class="nav" href="#">S10 처리 이력</a>
+<div style="margin-top: auto; padding: 14px 12px; border-radius: 10px; background: #17304F; color: #CBD5E1; font-size: 12px; line-height: 1.6">
+<div style="color: #7DD3FC; font-weight: 700; margin-bottom: 4px">내부망 모드</div>
+문서는 기관 서버 밖으로 나가지 않습니다. 화면의 개인정보는 가림 표시로만 보입니다.
+</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; padding: 24px 32px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<div>
+<div style="font-size: 12px; color: #475569">(가상) 새길정책지원원 · 공고 제2027-14호 · 담당 정하늘 주임</div>
+<h1 style="margin: 4px 0 0; font-size: 24px; color: #1E3A5F">2027 우리동네 가게 디지털 전환 지원사업</h1>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<label style="display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 12px; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; font-size: 13px; color: #475569">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+<input type="search" placeholder="접수번호·파일명 검색" aria-label="접수번호 또는 파일명 검색" style="border: 0; outline: 0; font: 13px 'Noto Sans KR', sans-serif; width: 160px">
+</label>
+<button class="btn" type="button">기준 문서 보기</button>
+<button class="btn btn-p" type="button">새 점검 실행</button>
+</div>
+</header>
+
+<section aria-label="처리 단계" class="card" style="padding: 18px 20px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 14px">
+<h2 style="margin: 0; font-size: 15px; color: #1E3A5F">처리 단계</h2>
+<span style="font-size: 12px; color: #475569">각 단계는 담당자 승인 후 다음으로 넘어갑니다</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="7">
+<div style="border-radius: 10px; padding: 12px; border: 1px solid {{s.border}}; background: {{s.bg}}; min-width: 0">
+<div style="font-size: 11px; color: #475569">{{s.code}}</div>
+<div style="font-size: 14px; font-weight: 700; color: #0F172A; margin: 2px 0 6px">{{s.name}}</div>
+<div style="font-size: 12px; font-weight: 500; color: {{s.fg}}">{{s.state}}</div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section aria-label="핵심 지표" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px">
+<sc-for list="{{kpis}}" as="k" hint-placeholder-count="5">
+<div class="card" style="padding: 16px 18px">
+<div style="font-size: 12px; color: #475569">{{k.label}}</div>
+<div style="font-size: 28px; font-weight: 700; color: {{k.color}}; margin-top: 4px">{{k.value}}</div>
+<div style="font-size: 12px; color: #475569; margin-top: 2px">{{k.sub}}</div>
+</div>
+</sc-for>
+</section>
+
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+
+<section aria-label="승인 대기함" class="card">
+<div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px">
+<h2 style="margin: 0; font-size: 15px; color: #1E3A5F">승인 대기함 <span style="color: #9A3412">3</span></h2>
+<span style="font-size: 12px; color: #475569">승인 전에는 실행하지 않습니다</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{gates}}" as="g" hint-placeholder-count="3">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid #E2E8F0; border-radius: 10px">
+<span style="font-size: 11px; font-weight: 700; color: #1A56A4; background: #E0F2FE; border-radius: 6px; padding: 3px 8px">{{g.gate}}</span>
+<div style="flex: 1 1 260px; min-width: 0">
+<div style="font-size: 14px; font-weight: 500">{{g.title}}</div>
+<div style="font-size: 12px; color: #475569; margin-top: 2px">{{g.desc}}</div>
+</div>
+<button class="btn" type="button">내용 보기</button>
+<button class="btn btn-p" type="button">{{g.action}}</button>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section aria-label="평가 결과" class="card" style="padding: 20px 0 8px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 0 20px 12px">
+<h2 style="margin: 0; font-size: 15px; color: #1E3A5F">평가 결과 <span style="font-weight: 400; font-size: 12px; color: #475569">· 판정은 후보이며 최종 결정은 담당자가 합니다</span></h2>
+<div role="group" aria-label="분류 필터" style="display: flex; gap: 6px">
+<sc-for list="{{filters}}" as="f" hint-placeholder-count="4">
+<button type="button" onClick="{{f.pick}}" aria-pressed="{{f.on}}" style="min-height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid {{f.border}}; background: {{f.bg}}; color: {{f.fg}}; font: 500 12px 'Noto Sans KR', sans-serif; cursor: pointer">{{f.label}}</button>
+</sc-for>
+</div>
+</div>
+<div style="overflow-x: auto">
+<table style="width: 100%; border-collapse: collapse; min-width: 720px">
+<thead><tr><th class="th">접수번호</th><th class="th">파일</th><th class="th">분류 후보</th><th class="th">사유</th><th class="th">적용 규칙</th><th class="th">다음 행동</th></tr></thead>
+<tbody>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="8">
+<tr>
+<td class="td" style="font-weight: 500; white-space: nowrap">{{r.id}}</td>
+<td class="td" style="color: #334155">{{r.file}}</td>
+<td class="td"><span style="display: inline-block; font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; background: {{r.bg}}; color: {{r.fg}}; white-space: nowrap">{{r.cls}}</span></td>
+<td class="td">{{r.reason}}</td>
+<td class="td" style="color: #475569; white-space: nowrap">{{r.rule}}</td>
+<td class="td"><a href="Review.dc.html" style="font-size: 13px; font-weight: 500; white-space: nowrap">{{r.next}}</a></td>
+</tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<div style="padding: 10px 20px 8px; font-size: 12px; color: #475569">목록에는 있으나 파일이 없는 건: R-0008, R-0012 · 원본 파일은 바꾸지 않고 사본으로만 처리합니다</div>
+</section>
+</div>
+
+<aside style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+
+<section aria-label="멈춤 보고" class="card" style="border-color: #FCA5A5">
+<div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B91C1C" stroke-width="2"><rect x="6" y="5" width="4" height="14" rx="1"></rect><rect x="14" y="5" width="4" height="14" rx="1"></rect></svg>
+<h2 style="margin: 0; font-size: 15px; color: #991B1B">통합본 생성 멈춤</h2>
+</div>
+<p style="margin: 0 0 12px; font-size: 13px; color: #334155; line-height: 1.6">심사위원 배부용 통합본을 만들지 않았습니다. 아래 조건이 풀리면 다시 실행합니다.</p>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{stops}}" as="t" hint-placeholder-count="3">
+<div style="padding: 10px 12px; border-radius: 8px; background: #FEF2F2">
+<div style="font-size: 12px; font-weight: 700; color: #991B1B">{{t.no}}</div>
+<div style="font-size: 13px; color: #0F172A; margin-top: 2px; line-height: 1.5">{{t.text}}</div>
+</div>
+</sc-for>
+</div>
+<div style="display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap">
+<button class="btn" type="button">확인 질문 초안</button>
+<button class="btn" type="button">멈춤 보고서</button>
+</div>
+</section>
+
+<section aria-label="한글 변환 상태" class="card">
+<h2 style="margin: 0 0 12px; font-size: 15px; color: #1E3A5F">한글(HWPX) 변환 검증</h2>
+<div style="display: flex; height: 12px; border-radius: 999px; overflow: hidden; background: #E2E8F0">
+<div style="width: 50%; background: #1A56A4"></div><div style="width: 33%; background: #F59E0B"></div><div style="width: 17%; background: #B91C1C"></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 12px">
+<div><div style="font-size: 12px; color: #475569">PASS</div><div style="font-size: 20px; font-weight: 700; color: #1A56A4">3</div></div>
+<div><div style="font-size: 12px; color: #475569">CHECK</div><div style="font-size: 20px; font-weight: 700; color: #B45309">2</div></div>
+<div><div style="font-size: 12px; color: #475569">FAIL</div><div style="font-size: 20px; font-weight: 700; color: #B91C1C">1</div></div>
+</div>
+<p style="margin: 10px 0 0; font-size: 12px; color: #475569; line-height: 1.6">CHECK·FAIL은 표 칸 병합과 서명란 위치 차이입니다. 내보내기는 최종 검수 승인 전까지 잠겨 있습니다.</p>
+</section>
+
+<section aria-label="최근 처리 이력" class="card">
+<h2 style="margin: 0 0 12px; font-size: 15px; color: #1E3A5F">최근 처리 이력</h2>
+<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{logs}}" as="l" hint-placeholder-count="5">
+<li style="display: flex; gap: 10px">
+<span aria-hidden="true" style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: {{l.dot}}; margin-top: 6px"></span>
+<div style="min-width: 0"><div style="font-size: 13px; line-height: 1.5">{{l.text}}</div><div style="font-size: 11px; color: #475569">{{l.who}} · {{l.time}}</div></div>
+</li>
+</sc-for>
+</ol>
+</section>
+</aside>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1560}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { f: 'all' }; }
+  renderVals() {
+    const C = {
+      ok: { bg: '#E0F2FE', fg: '#075985' }, rv: { bg: '#FFEDD5', fg: '#9A3412' },
+      out: { bg: '#F1F5F9', fg: '#334155' }
+    };
+    const all = [
+      ['R-0001', '새벽빵집_신청서', 'ok', '접수가능', '모든 규칙 충족', 'A1–C3', '통합본 대상'],
+      ['R-0002', '골목국수 신청서', 'ok', '접수가능', '모든 규칙 충족', 'A1–C3', '통합본 대상'],
+      ['R-0003', '달빛꽃집 (최종) 외 1', 'rv', '검토필요', '같은 접수번호 파일 2개, 유효본 미확정', 'C3', '담당자 판단'],
+      ['R-0004', '동네철물_신청', 'rv', '검토필요', '사업자등록번호 칸 비어 있음', 'B2', '보완 요청 초안'],
+      ['R-0005', '한결분식', 'rv', '검토필요', '개인정보 수집 동의 미체크', 'B5', '보완 요청 초안'],
+      ['R-0006', '소담반찬_수정본', 'ok', '접수가능', '분야 표기 해석 필요(POS·온라인)', 'C2 해석', '가림 확인'],
+      ['R-0007', '오후의커피_신청서', 'rv', '검토필요', '사업 계획 칸 비어 있음', 'B3', '보완 요청 초안'],
+      ['R-0009', '해든김밥', 'rv', '검토필요', '지원 요청액이 한도 300만 원 초과', 'C1', '보완 요청 초안'],
+      ['R-0010', '들꽃떡집', 'rv', '검토필요', '분야 3개 선택, 서명 이름 빈칸', 'C2·B4', '보완 요청 초안'],
+      ['R-0011', '푸른안경원_신청서', 'ok', '접수가능', '목록과 상호 표기 차이', 'A1 해석', '가림본 확인'],
+      ['목록 외', '행복마트', 'out', '검토필요', '접수 목록에 없는 파일', '—', '담당자 판단']
+    ];
+    const f = this.state.f;
+    const rows = all.filter(r => f === 'all' || (f === 'ok' && r[2] === 'ok') || (f === 'rv' && r[2] !== 'ok'))
+      .map(r => ({ id: r[0], file: r[1], bg: C[r[2]].bg, fg: C[r[2]].fg, cls: r[3], reason: r[4], rule: r[5], next: r[6] }));
+    const fl = [['all', '전체 12'], ['ok', '접수가능 4'], ['rv', '검토필요 8']].map(([k, label]) => {
+      const on = f === k;
+      return { label, on: on ? 'true' : 'false', bg: on ? '#1E3A5F' : '#FFFFFF', fg: on ? '#FFFFFF' : '#1E3A5F', border: on ? '#1E3A5F' : '#CBD5E1', pick: () => this.setState({ f: k }) };
+    });
+    const st = { done: ['#F0F9FF', '#BAE6FD', '#075985', '완료'], wait: ['#FFF7ED', '#FDBA74', '#9A3412', '승인 대기'], stop: ['#FEF2F2', '#FCA5A5', '#991B1B', '멈춤'], todo: ['#FFFFFF', '#E2E8F0', '#475569', '대기'] };
+    const steps = [['M1', '기준 문서', 'done'], ['M2', '문서 연결', 'done'], ['M3', '평가', 'done'], ['M4', '보완 처리', 'wait'], ['M5', '통합본', 'stop'], ['M6', '한글 변환', 'wait'], ['M7', '검수·승인', 'todo']]
+      .map(([code, name, s]) => ({ code, name, bg: st[s][0], border: st[s][1], fg: st[s][2], state: st[s][3] }));
+    return {
+      steps, rows, filters: fl,
+      kpis: [
+        { label: '접수 목록', value: '12건', sub: '파일 12개 · 파일 없음 2', color: '#1E3A5F' },
+        { label: '평가 완료', value: '12', sub: '규칙 14개 적용', color: '#1E3A5F' },
+        { label: '접수가능 후보', value: '4', sub: '통합본 후보', color: '#1A56A4' },
+        { label: '검토필요 후보', value: '8', sub: '보완 요청 6 · 판단 2', color: '#B45309' },
+        { label: '승인 대기', value: '3', sub: '가장 오래된 것 2시간 전', color: '#B91C1C' }
+      ],
+      gates: [
+        { gate: 'G2', title: '보완 요청 초안 6건 검토', desc: '기한 5일 · 1회 보완 기준 반영 · 발송은 담당자가 직접', action: '승인' },
+        { gate: 'G3', title: '자동 처리 계획: 가림 4건 · 파일명 정리 12건', desc: '사본에만 적용 · 원본 유지 · 되돌리기 가능', action: '승인' },
+        { gate: 'G4', title: '한글 변환 결과 CHECK 2건 확인', desc: '표 칸 병합 차이 · 원본과 나란히 비교', action: '검토 시작' }
+      ],
+      stops: [
+        { no: '조건 1 · 번호 불일치', text: '승인 목록 4건과 가림 완료 목록 3건의 번호가 다릅니다(R-0006 없음).' },
+        { no: '조건 2 · 정렬 불가', text: 'R-0003 유효본이 정해지지 않아 접수번호 순서를 확정할 수 없습니다.' },
+        { no: '조건 4 · 가림 누락', text: 'R-0006 파일 2쪽에서 생년월일 형식의 숫자 8자리가 보입니다(값 비표시).' }
+      ],
+      logs: [
+        { text: '통합본 생성 멈춤 — 조건 1·2·4', who: '평가 에이전트', time: '오늘 14:12', dot: '#B91C1C' },
+        { text: 'R-0011 가림본 생성(사본 1개)', who: '정하늘', time: '오늘 13:40', dot: '#1A56A4' },
+        { text: '검토필요 사본 8개를 하위 폴더에 저장', who: '평가 에이전트', time: '오늘 11:05', dot: '#1A56A4' },
+        { text: '점검 계획 승인(G1)', who: '정하늘', time: '오늘 10:52', dot: '#0EA5E9' },
+        { text: '우선 기준 확정 — 정정 공고 우선', who: '팀장 승인', time: '어제 17:30', dot: '#0EA5E9' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

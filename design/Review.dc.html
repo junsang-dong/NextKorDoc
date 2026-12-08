@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>NextKorDoc 평가 결과 상세와 보완 처리</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F6FA}
+a{color:#1A56A4}a:hover{color:#1E3A5F}
+.card{background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:18px;box-sizing:border-box}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 16px;border-radius:8px;font:500 13px 'Noto Sans KR',sans-serif;cursor:pointer;border:1px solid #CBD5E1;background:#FFFFFF;color:#1E3A5F}
+.btn-p{background:#1A56A4;border-color:#1A56A4;color:#FFFFFF}
+.mask{display:inline-block;background:#1E293B;color:#FFFFFF;border-radius:4px;padding:0 8px;font-size:12px}
+</style>
+</helmet>
+<div style="font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif; color: #0F172A; min-height: 100vh; background: #F4F6FA; padding: 20px 28px 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<div>
+<a href="Main.dc.html" style="font-size: 13px; text-decoration: none">← 사업 진행 현황</a>
+<h1 style="margin: 6px 0 0; font-size: 22px; color: #1E3A5F">평가 결과 상세 · 보완 처리</h1>
+<div style="font-size: 12px; color: #475569; margin-top: 2px">공고 제2027-14호 · 적용 기준: 공고 본문 + 정정 공지(우선) + 내부 지침(빈칸 보충)</div>
+</div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<button class="btn" type="button">이전 건</button>
+<button class="btn" type="button">다음 건</button>
+</div>
+</header>
+
+<div style="display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-start">
+
+<section aria-label="문서 목록" class="card" style="flex: 1 1 220px; max-width: 260px; padding: 12px">
+<h2 style="margin: 4px 6px 10px; font-size: 14px; color: #1E3A5F">문서 12</h2>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<sc-for list="{{docs}}" as="d" hint-placeholder-count="11">
+<button type="button" onClick="{{d.pick}}" aria-pressed="{{d.on}}" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; padding: 6px 10px; border-radius: 8px; border: 1px solid {{d.border}}; background: {{d.bg}}; cursor: pointer; text-align: left; font-family: inherit">
+<span style="min-width: 0"><span style="display: block; font-size: 13px; font-weight: 500; color: #0F172A">{{d.id}}</span><span style="display: block; font-size: 11px; color: #475569">{{d.name}}</span></span>
+<span style="flex: none; font-size: 11px; font-weight: 500; padding: 2px 8px; border-radius: 999px; background: {{d.cbg}}; color: {{d.cfg}}">{{d.cls}}</span>
+</button>
+</sc-for>
+</div>
+</section>
+
+<section aria-label="문서 미리보기" class="card" style="flex: 999 1 420px; min-width: 0; padding: 0; overflow: hidden">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 14px 18px; border-bottom: 1px solid #E2E8F0">
+<div><div style="font-size: 15px; font-weight: 700">R-0009 · 해든김밥.docx</div><div style="font-size: 12px; color: #475569">2쪽 · 원본 그대로 · 개인정보 가림 표시</div></div>
+<span style="font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 999px; background: #FFEDD5; color: #9A3412">검토필요 후보</span>
+</div>
+<div style="padding: 24px; background: #EEF2F7">
+<div style="background: #FFFFFF; max-width: 620px; margin: 0 auto; padding: 32px 36px; box-shadow: 0 1px 3px rgba(15,23,42,0.12); font-size: 13px; line-height: 1.7">
+<div style="text-align: center; font-size: 17px; font-weight: 700; margin-bottom: 18px">2027 우리동네 가게 디지털 전환 지원사업 신청서</div>
+<table style="width: 100%; border-collapse: collapse">
+<tbody>
+<tr><th style="width: 34%; text-align: left; font-weight: 500; background: #F8FAFC; border: 1px solid #CBD5E1; padding: 6px 10px">상호</th><td style="border: 1px solid #CBD5E1; padding: 6px 10px">해든김밥</td></tr>
+<tr><th style="text-align: left; font-weight: 500; background: #F8FAFC; border: 1px solid #CBD5E1; padding: 6px 10px">대표자 성명</th><td style="border: 1px solid #CBD5E1; padding: 6px 10px"><span class="mask">성명 가림</span></td></tr>
+<tr><th style="text-align: left; font-weight: 500; background: #F8FAFC; border: 1px solid #CBD5E1; padding: 6px 10px">사업자등록번호</th><td style="border: 1px solid #CBD5E1; padding: 6px 10px"><span class="mask">번호 가림</span> <span style="font-size: 12px; color: #075985">기재됨</span></td></tr>
+<tr><th style="text-align: left; font-weight: 500; background: #F8FAFC; border: 1px solid #CBD5E1; padding: 6px 10px">연락처</th><td style="border: 1px solid #CBD5E1; padding: 6px 10px"><span class="mask">연락처 가림</span></td></tr>
+<tr><th style="text-align: left; font-weight: 500; background: #F8FAFC; border: 1px solid #CBD5E1; padding: 6px 10px">지원 분야</th><td style="border: 1px solid #CBD5E1; padding: 6px 10px">스마트 주문(키오스크·테이블 주문)</td></tr>
+<tr><th style="text-align: left; font-weight: 500; background: #FFF7ED; border: 2px solid #F97316; padding: 6px 10px">지원 요청 금액</th><td style="border: 2px solid #F97316; padding: 6px 10px; background: #FFF7ED"><b>3,600,000원</b> <span style="font-size: 12px; color: #9A3412">· 한도 3,000,000원</span></td></tr>
+<tr><th style="text-align: left; font-weight: 500; background: #F8FAFC; border: 1px solid #CBD5E1; padding: 6px 10px">자부담</th><td style="border: 1px solid #CBD5E1; padding: 6px 10px">1,200,000원</td></tr>
+<tr><th style="text-align: left; font-weight: 500; background: #F8FAFC; border: 1px solid #CBD5E1; padding: 6px 10px">개인정보 동의</th><td style="border: 1px solid #CBD5E1; padding: 6px 10px">☑ 동의함</td></tr>
+</tbody>
+</table>
+<p style="margin: 16px 0 0; color: #475569; font-size: 12px">사업 계획 요약 · 키오스크 2대 도입과 네이버 예약 연동으로 점심 대기 시간을 줄입니다. …</p>
+</div>
+</div>
+</section>
+
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+
+<section aria-label="규칙별 판정" class="card">
+<h2 style="margin: 0 0 10px; font-size: 14px; color: #1E3A5F">규칙별 판정</h2>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{rules}}" as="r" hint-placeholder-count="6">
+<div style="display: flex; gap: 10px; align-items: flex-start; padding: 9px 0; border-bottom: 1px solid #F1F5F9">
+<span style="flex: none; width: 40px; font-size: 12px; font-weight: 700; color: #475569; padding-top: 2px">{{r.no}}</span>
+<div style="flex: 1; min-width: 0"><div style="font-size: 13px">{{r.item}}</div><div style="font-size: 11px; color: #475569">{{r.where}}</div></div>
+<span style="flex: none; font-size: 11px; font-weight: 500; padding: 2px 8px; border-radius: 999px; background: {{r.bg}}; color: {{r.fg}}">{{r.verdict}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section aria-label="보완 요청 초안" class="card">
+<div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px">
+<h2 style="margin: 0; font-size: 14px; color: #1E3A5F">보완 요청 초안</h2>
+<span style="font-size: 11px; color: #475569">발송하지 않음</span>
+</div>
+<label for="draft" style="font-size: 12px; color: #475569">문구 (공고 제9조 기한 5일 · 1회 반영)</label>
+<textarea id="draft" rows="4" style="display: block; width: 100%; box-sizing: border-box; margin-top: 6px; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 8px; font: 13px/1.6 'Noto Sans KR', sans-serif; resize: vertical">지원 요청 금액이 한도(300만 원)를 넘습니다. 12월 15일까지 한도 안의 금액으로 고친 신청서를 1회 다시 제출해 주십시오.</textarea>
+<div style="margin-top: 12px; padding: 10px 12px; border-radius: 8px; background: #F8FAFC; font-size: 12px; color: #334155; line-height: 1.6">
+<b style="color: #1E3A5F">이 건에 허용된 처리</b><br>
+자동: 가림 · 파일명 정리 · 변환 / 요청: 금액 정정 / 금지: 금액을 대신 고치기, 완료 기록 자동 작성
+</div>
+</section>
+
+<section aria-label="담당자 결정" class="card" style="border-color: #93C5FD">
+<h2 style="margin: 0 0 4px; font-size: 14px; color: #1E3A5F">담당자 결정</h2>
+<p style="margin: 0 0 12px; font-size: 12px; color: #475569">에이전트 판정은 후보입니다. 결정은 처리 이력에 남습니다.</p>
+<div role="radiogroup" aria-label="결정 선택" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{choices}}" as="c" hint-placeholder-count="3">
+<button type="button" role="radio" aria-checked="{{c.on}}" onClick="{{c.pick}}" style="min-height: 44px; border-radius: 8px; border: 1px solid {{c.border}}; background: {{c.bg}}; color: {{c.fg}}; font: 500 13px 'Noto Sans KR', sans-serif; cursor: pointer">{{c.label}}</button>
+</sc-for>
+</div>
+<button class="btn btn-p" type="button" style="width: 100%; margin-top: 12px">결정 저장 · 다음 건으로</button>
+</section>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1180}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { sel: 'R-0009', pick: 'req' }; }
+  renderVals() {
+    const ok = ['#E0F2FE', '#075985'], rv = ['#FFEDD5', '#9A3412'], gy = ['#F1F5F9', '#334155'];
+    const list = [
+      ['R-0001', '새벽빵집', ok, '가능'], ['R-0002', '골목국수', ok, '가능'], ['R-0003', '달빛꽃집 ×2', rv, '검토'],
+      ['R-0004', '동네철물', rv, '검토'], ['R-0005', '한결분식', rv, '검토'], ['R-0006', '소담반찬', ok, '가능'],
+      ['R-0007', '오후의커피', rv, '검토'], ['R-0009', '해든김밥', rv, '검토'], ['R-0010', '들꽃떡집', rv, '검토'],
+      ['R-0011', '푸른안경원', ok, '가능'], ['목록 외', '행복마트', gy, '검토']
+    ];
+    const docs = list.map(([id, name, c, cls]) => {
+      const on = this.state.sel === id;
+      return { id, name, cls, cbg: c[0], cfg: c[1], on: on ? 'true' : 'false', bg: on ? '#EFF6FF' : '#FFFFFF', border: on ? '#1A56A4' : '#FFFFFF', pick: () => this.setState({ sel: id }) };
+    });
+    const V = { '충족': ok, '초과': ['#FFEDD5', '#9A3412'], '확인': ['#EDE9FE', '#5B21B6'] };
+    const rules = [
+      ['A1', '대상 지역 소재 소상공인', '주소 칸 · 1쪽', '충족'], ['A2', '업력 6개월 이상', '개업일 칸 · 1쪽', '충족'],
+      ['B1', '신청서 필수 칸 기재', '1–2쪽 전체', '충족'], ['B5', '개인정보 수집 동의', '동의란 · 2쪽', '충족'],
+      ['C1', '지원 한도 300만 원 이하', '요청 금액 칸 · 1쪽', '초과'], ['B6', '최근 발급 증빙 서류', '공고 문구 불명확', '확인']
+    ].map(([no, item, where, v]) => ({ no, item, where, verdict: v === '확인' ? '담당자 확인' : v, bg: V[v][0], fg: V[v][1] }));
+    const choices = [['req', '보완 요청'], ['keep', '판단 보류'], ['ok', '접수가능 처리']].map(([k, label]) => {
+      const on = this.state.pick === k;
+      return { label, on: on ? 'true' : 'false', bg: on ? '#1E3A5F' : '#FFFFFF', fg: on ? '#FFFFFF' : '#1E3A5F', border: on ? '#1E3A5F' : '#CBD5E1', pick: () => this.setState({ pick: k }) };
+    });
+    return { docs, rules, choices };
+  }
+}
+</script>
+</body>
+</html>
